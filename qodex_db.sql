@@ -174,4 +174,4 @@ LIMIT 3;
 --@block
 SELECT quiz.titre_quiz, categories.nom_categorie
 FROM quiz 
-JOIN categories ON quiz.id_categorie = categories.id_categorie;
+JOIN categories ON quiz.id_categorie = categories.id_categoie;
